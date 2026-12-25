@@ -124,6 +124,7 @@ sources:
       - test/tb_axi_addr_test.sv
       - test/tb_axi_atop_filter.sv
       - test/tb_axi_bus_compare.sv
+      - test/tb_axi_burst_splitter_gran_boundary.sv
       - test/tb_axi_cdc.sv
       - test/tb_axi_delayer.sv
       - test/tb_axi_dw_downsizer.sv

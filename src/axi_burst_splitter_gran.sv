@@ -124,7 +124,7 @@ module axi_burst_splitter_gran #(
       // The AXI Spec (A3.4.1) only allows splitting non-modifiable transactions ..
       if (!axi_pkg::modifiable(cache)) begin
         // .. if they are INCR bursts and longer than 16 beats.
-        return (burst == axi_pkg::BURST_INCR) & (len > 16);
+        return (burst == axi_pkg::BURST_INCR) & (len >= 16);
       end
 
       // All other transactions are supported for splitting.
