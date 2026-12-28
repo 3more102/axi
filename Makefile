@@ -31,6 +31,7 @@ TBS         ?= axi_addr_test \
                axi_lite_to_apb \
                axi_lite_to_axi \
                axi_lite_mailbox \
+               axi_lite_mux \
                axi_lite_xbar \
                axi_modify_address \
                axi_serializer \

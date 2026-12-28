@@ -108,6 +108,7 @@ filesets:
       - test/tb_axi_lite_to_apb.sv
       - test/tb_axi_to_apb.sv
       - test/tb_axi_lite_to_axi.sv
+      - test/tb_axi_lite_mux.sv
       - test/tb_axi_lite_xbar.sv
       - test/tb_axi_modify_address.sv
       - test/tb_axi_serializer.sv
@@ -198,6 +199,7 @@ targets:
   sim_lite_regs     : { filesets : [rtl,benchs] , toplevel: tb_axi_lite_regs      }
   sim_lite_to_apb   : { filesets : [rtl,benchs] , toplevel: tb_axi_lite_to_apb    }
   sim_lite_to_axi   : { filesets : [rtl,benchs] , toplevel: tb_axi_lite_to_axi    }
+  sim_lite_mux      : { filesets : [rtl,benchs] , toplevel: tb_axi_lite_mux       }
   sim_lite_xbar     : { filesets : [rtl,benchs] , toplevel: tb_axi_lite_xbar      }
   sim_modify_address: { filesets : [rtl,benchs] , toplevel: tb_axi_modify_address }
   sim_serializer    : { filesets : [rtl,benchs] , toplevel: tb_axi_serializer     }
