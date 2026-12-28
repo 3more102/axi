@@ -97,6 +97,7 @@ filesets:
       - test/tb_axi_bus_compare.sv
       - test/tb_axi_cdc.sv
       - test/tb_axi_delayer.sv
+      - test/tb_axi_demux_id_counters.sv
       - test/tb_axi_dw_downsizer.sv
       - test/tb_axi_dw_upsizer.sv
       - test/tb_axi_fifo.sv
@@ -190,6 +191,7 @@ targets:
   sim_atop_filter   : { filesets : [rtl,benchs] , toplevel: tb_axi_atop_filter    }
   sim_cdc           : { filesets : [rtl,benchs] , toplevel: tb_axi_cdc            }
   sim_delayer       : { filesets : [rtl,benchs] , toplevel: tb_axi_delayer        }
+  sim_demux_id_counters: { filesets : [rtl,benchs], toplevel: tb_axi_demux_id_counters }
   sim_dw_pkg        : { filesets : [rtl,benchs] , toplevel: tb_axi_dw_pkg         }
   sim_dw_upsizer    : { filesets : [rtl,benchs] , toplevel: tb_axi_dw_upsizer     }
   sim_isolate       : { filesets : [rtl,benchs] , toplevel: tb_axi_isolate        }
