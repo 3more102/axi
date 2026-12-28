@@ -129,6 +129,7 @@ sources:
       - test/tb_axi_dw_downsizer.sv
       - test/tb_axi_dw_upsizer.sv
       - test/tb_axi_fifo.sv
+      - test/tb_axi_id_remap_table.sv
       - test/tb_axi_isolate.sv
       - test/tb_axi_lite_dw_converter.sv
       - test/tb_axi_lite_mailbox.sv
