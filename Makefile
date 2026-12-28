@@ -38,7 +38,8 @@ TBS         ?= axi_addr_test \
                axi_to_apb \
                axi_to_axi_lite \
                axi_to_mem_banked \
-               axi_xbar
+               axi_xbar \
+               axi_zero_mem
 
 SIM_TARGETS := $(addsuffix .log,$(addprefix sim-,$(TBS)))
 

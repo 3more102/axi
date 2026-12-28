@@ -116,6 +116,7 @@ filesets:
       - test/tb_axi_to_axi_lite.sv
       - test/tb_axi_to_mem_banked.sv
       - test/tb_axi_xbar.sv
+      - test/tb_axi_zero_mem.sv
     file_type : systemVerilogSource
     depend :
       - ">=pulp-platform.org::common_verification:0.2.5"
@@ -204,4 +205,5 @@ targets:
   sim_sim_mem       : { filesets : [rtl,benchs] , toplevel: tb_axi_sim_mem        }
   sim_to_axi_lite   : { filesets : [rtl,benchs] , toplevel: tb_axi_to_axi_lite    }
   sim_xbar          : { filesets : [rtl,benchs] , toplevel: tb_axi_xbar           }
+  sim_zero_mem      : { filesets : [rtl,benchs] , toplevel: tb_axi_zero_mem       }
   sim_xbar_pkg      : { filesets : [rtl,benchs] , toplevel: tb_axi_xbar_pkg       }
