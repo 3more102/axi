@@ -134,6 +134,7 @@ sources:
       - test/tb_axi_lite_mailbox.sv
       - test/tb_axi_lite_regs.sv
       - test/tb_axi_iw_converter.sv
+      - test/tb_axi_id_prepend.sv
       - test/tb_axi_lite_to_apb.sv
       - test/tb_axi_to_apb.sv
       - test/tb_axi_lite_to_axi.sv
