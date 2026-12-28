@@ -102,7 +102,8 @@ module axi_lite_lfsr #(
         .flush_i    ( 1'b0                ),
         .usage_o    ( /* NOT CONNECTED */ ),
         .data_i     ( 1'b0                ),
-        .valid_i    ( req_i.w_valid       ),
+        // Serial shifting blocks W acceptance; never enqueue a response for it.
+        .valid_i    ( req_i.w_valid & !w_ser_en_i ),
         .ready_o    ( w_b_fifo_ready      ),
         .data_o     ( /* NOT CONNECTED */ ),
         .valid_o    ( w_b_fifo_valid      ),
