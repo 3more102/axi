@@ -26,6 +26,7 @@ TBS         ?= axi_addr_test \
                axi_dw_upsizer \
                axi_fifo \
                axi_isolate \
+               axi_inval_filter \
                axi_iw_converter \
                axi_lite_regs \
                axi_lite_to_apb \

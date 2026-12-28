@@ -101,6 +101,7 @@ filesets:
       - test/tb_axi_dw_upsizer.sv
       - test/tb_axi_fifo.sv
       - test/tb_axi_isolate.sv
+      - test/tb_axi_inval_filter.sv
       - test/tb_axi_iw_converter.sv
       - test/tb_axi_lite_dw_converter.sv
       - test/tb_axi_lite_mailbox.sv
