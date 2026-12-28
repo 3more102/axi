@@ -102,6 +102,7 @@ filesets:
       - test/tb_axi_fifo.sv
       - test/tb_axi_isolate.sv
       - test/tb_axi_iw_converter.sv
+      - test/tb_axi_lite_demux_order.sv
       - test/tb_axi_lite_dw_converter.sv
       - test/tb_axi_lite_mailbox.sv
       - test/tb_axi_lite_regs.sv
@@ -194,6 +195,7 @@ targets:
   sim_dw_upsizer    : { filesets : [rtl,benchs] , toplevel: tb_axi_dw_upsizer     }
   sim_isolate       : { filesets : [rtl,benchs] , toplevel: tb_axi_isolate        }
   sim_iw_converter  : { filesets : [rtl,benchs] , toplevel: tb_axi_iw_converter   }
+  sim_lite_demux_order: { filesets : [rtl,benchs] , toplevel: tb_axi_lite_demux_order }
   sim_lite_mailbox  : { filesets : [rtl,benchs] , toplevel: tb_axi_lite_mailbox   }
   sim_lite_regs     : { filesets : [rtl,benchs] , toplevel: tb_axi_lite_regs      }
   sim_lite_to_apb   : { filesets : [rtl,benchs] , toplevel: tb_axi_lite_to_apb    }
