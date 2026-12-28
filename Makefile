@@ -20,6 +20,7 @@ else
 endif
 
 TBS         ?= axi_addr_test \
+               axi_pkg_contract \
                axi_atop_filter \
                axi_cdc axi_delayer \
                axi_dw_downsizer \

@@ -93,6 +93,7 @@ filesets:
       - test/tb_axi_xbar_pkg.sv
       - test/axi_synth_bench.sv
       - test/tb_axi_addr_test.sv
+      - test/tb_axi_pkg_contract.sv
       - test/tb_axi_atop_filter.sv
       - test/tb_axi_bus_compare.sv
       - test/tb_axi_cdc.sv
@@ -187,6 +188,7 @@ targets:
     <<: *sim
     toplevel: tb_axi_dw_downsizer
   sim_addr_test     : { filesets : [rtl,benchs] , toplevel: tb_axi_addr_test      }
+  sim_pkg_contract  : { filesets : [rtl,benchs] , toplevel: tb_axi_pkg_contract   }
   sim_atop_filter   : { filesets : [rtl,benchs] , toplevel: tb_axi_atop_filter    }
   sim_cdc           : { filesets : [rtl,benchs] , toplevel: tb_axi_cdc            }
   sim_delayer       : { filesets : [rtl,benchs] , toplevel: tb_axi_delayer        }
