@@ -21,7 +21,7 @@ endif
 
 TBS         ?= axi_addr_test \
                axi_atop_filter \
-               axi_cdc axi_delayer \
+               axi_cdc axi_cut_bypass axi_delayer \
                axi_dw_downsizer \
                axi_dw_upsizer \
                axi_fifo \
